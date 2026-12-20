@@ -1,94 +1,52 @@
-<!-- Header: saved once as a static file so it never fails to load (see setup notes) -->
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="header"/>
-</p>
+<h2>Hi👋! I'm Gin Kiat, and I am an aspiring EC/Software engineer who has an interest in photography and image fusion!</h2>
 
-<h2 align="center">Hi 👋, I'm Gin Kiat</h2>
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:c9a84c&height=140&section=header&animation=fadeIn&fontAlignY=55&desc=Aspiring%20Software%20Engineer%20%7C%20Photography%20%7C%20Image%20Fusion&descSize=18&descAlignY=75&fontColor=d4af36)
 
-<p align="center">
-  Diploma student at Nanyang Polytechnic working on <b>computer vision</b> and <b>computational photography</b>.<br/>
-  Previously a research intern at <b>LIGM (ESIEE Paris / Université Gustave Eiffel)</b>, building long-exposure fusion pipelines.
-</p>
 
-<p align="center">
-  <a href="https://portfolio.ginkiatho.workers.dev"><img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=cloudflare&logoColor=c9a84c"/></a>
-  <a href="https://www.linkedin.com/in/ginkiatho"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=c9a84c"/></a>
-</p>
 
----
 
-### 📸 Featured work
+<div align="center">
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Saibot2012/Long-Exposure-Fusion-Recreation">
-        <!-- TODO: replace with a result image from the repo -->
-        <img src="https://raw.githubusercontent.com/Saibot2012/Long-Exposure-Fusion-Recreation/main/PATH/TO/result.jpg" width="100%"/>
-      </a>
-      <b><a href="https://github.com/Saibot2012/Long-Exposure-Fusion-Recreation">Long-Exposure Fusion</a></b><br/>
-      Turns a handheld burst into a long-exposure photo: LightGlue alignment, RIFE frame interpolation and Higra sky segmentation.
+    <td style="border: none;">
+      <img src="https://streak-stats.demolab.com?user=Saibot2012&theme=dark&hide_border=true&ring=c9a84c&fire=c9a84c&currStreakLabel=c9a84c&background=0a0a0a&stroke=1e1e1e&sideLabels=888888&dates=888888" width="420"/>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Saibot2012/Time-Lapse-Fusion">
-        <!-- TODO: replace with a result image from the repo -->
-        <img src="https://raw.githubusercontent.com/Saibot2012/Time-Lapse-Fusion/main/PATH/TO/result.jpg" width="100%"/>
-      </a>
-      <b><a href="https://github.com/Saibot2012/Time-Lapse-Fusion">Time-Lapse Fusion</a></b><br/>
-      Blends every frame of a time-lapse into one image, inspired by F. Estrada (University of Toronto).
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Saibot2012/Image-Quality-Analyzer">
-        <!-- TODO: replace with a heatmap/report screenshot -->
-        <img src="https://raw.githubusercontent.com/Saibot2012/Image-Quality-Analyzer/main/PATH/TO/heatmap.jpg" width="100%"/>
-      </a>
-      <b><a href="https://github.com/Saibot2012/Image-Quality-Analyzer">Image Quality Analyzer</a></b><br/>
-      Sharp/blurry and eye-state models with face/eye detection, heatmap overlays and a Flask report app.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Saibot2012/AirControl">
-        <!-- TODO: replace with a GIF/screenshot of a gesture in action -->
-        <img src="https://raw.githubusercontent.com/Saibot2012/AirControl/main/PATH/TO/demo.gif" width="100%"/>
-      </a>
-      <b><a href="https://github.com/Saibot2012/AirControl">AirControl</a></b> <i>(in progress)</i><br/>
-      Control your computer with hand gestures through a webcam.
+    <td style="border: none;">
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saibot2012&bg_color=0a0a0a&color=c9a84c&line=c9a84c&point=1a1a1a&hide_border=true" width="420"/>
     </td>
   </tr>
 </table>
 
----
+</div>
 
-### 🛠️ Tools
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0a0a0a?style=flat&logo=python&logoColor=c9a84c"/>
-  <img src="https://img.shields.io/badge/OpenCV-0a0a0a?style=flat&logo=opencv&logoColor=c9a84c"/>
-  <img src="https://img.shields.io/badge/PyTorch-0a0a0a?style=flat&logo=pytorch&logoColor=c9a84c"/>
-  <img src="https://img.shields.io/badge/Flask-0a0a0a?style=flat&logo=flask&logoColor=c9a84c"/>
-  <img src="https://img.shields.io/badge/Linux-0a0a0a?style=flat&logo=linux&logoColor=c9a84c"/>
-  <img src="https://img.shields.io/badge/Git-0a0a0a?style=flat&logo=git&logoColor=c9a84c"/>
-  <img src="https://img.shields.io/badge/HTML5-0a0a0a?style=flat&logo=html5&logoColor=c9a84c"/>
-  <img src="https://img.shields.io/badge/CSS3-0a0a0a?style=flat&logo=css3&logoColor=c9a84c"/>
-  <img src="https://img.shields.io/badge/VS%20Code-0a0a0a?style=flat&logo=vscode&logoColor=c9a84c"/>
-  <img src="https://img.shields.io/badge/Visual%20Studio-0a0a0a?style=flat&logo=visualstudio&logoColor=c9a84c"/>
-  <img src="https://img.shields.io/badge/Cisco-0a0a0a?style=flat&logo=cisco&logoColor=c9a84c"/>
-</p>
 
----
+<div align="center">
 
-### 📊 Activity
+![Python](https://img.shields.io/badge/Python-0a0a0a?style=flat&logo=python&logoColor=c9a84c)
+![OpenCV](https://img.shields.io/badge/OpenCV-0a0a0a?style=flat&logo=opencv&logoColor=c9a84c)
+![Linux](https://img.shields.io/badge/Linux-0a0a0a?style=flat&logo=linux&logoColor=c9a84c)
+![Git](https://img.shields.io/badge/Git-0a0a0a?style=flat&logo=git&logoColor=c9a84c)
+![HTML5](https://img.shields.io/badge/HTML5-0a0a0a?style=flat&logo=html5&logoColor=c9a84c)
+![CSS3](https://img.shields.io/badge/CSS3-0a0a0a?style=flat&logo=css3&logoColor=c9a84c)
+![VS Code](https://img.shields.io/badge/VS%20Code-0a0a0a?style=flat&logo=vscode&logoColor=c9a84c)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-0a0a0a?style=flat&logo=visualstudio&logoColor=c9a84c)
+![Cisco](https://img.shields.io/badge/Cisco-0a0a0a?style=flat&logo=cisco&logoColor=c9a84c)
 
-<!-- Both images are generated by GitHub Actions in this repo, so they don't rely on outside servers -->
-<p align="center">
-  <img src="./metrics.svg" alt="GitHub metrics"/>
-</p>
+</div>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Saibot2012/Saibot2012/output/snake-dark.svg" alt="contribution snake"/>
-</p>
 
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="footer"/>
-</p>
+
+
+![status](https://img.shields.io/badge/status-coding%20in%20progress-0a0a0a?style=for-the-badge&logo=github&logoColor=c9a84c)
+![snake](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake-dark.svg)
+
+
+<div align="center">
+
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=Saibot2012.Saibot2012&color=c9a84c&labelColor=0a0a0a&label=profile%20visits)
+
+</div>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:c9a84c,100:0a0a0a&height=80&section=footer)
